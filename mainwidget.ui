@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWidget</class>
+ <widget class="QWidget" name="MainWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1909</width>
+    <height>987</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="windowTitle">
+   <string>MainWidget</string>
+  </property>
+  <widget class="ClickableLabel" name="label_action1">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>330</y>
+     <width>81</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>24</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_info1">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>330</y>
+     <width>601</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>27</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_info2">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>480</y>
+     <width>601</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>27</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_action2">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>480</y>
+     <width>81</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>24</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_info3">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>630</y>
+     <width>601</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>27</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_action3">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>630</y>
+     <width>81</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>24</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblClock">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>60</y>
+     <width>601</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <pointsize>35</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+
+color:#F0F8FF;
+
+background-color:transparent;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>2024年11月7日 21:43:00</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnSpeech">
+   <property name="geometry">
+    <rect>
+     <x>1600</x>
+     <y>770</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>语音播报</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnCall">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>900</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>语音通话</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnLock_2">
+   <property name="geometry">
+    <rect>
+     <x>880</x>
+     <y>900</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>加载文件</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnExit">
+   <property name="geometry">
+    <rect>
+     <x>1600</x>
+     <y>900</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>退出</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnLock">
+   <property name="geometry">
+    <rect>
+     <x>510</x>
+     <y>900</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>同步消息</string>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_msg2">
+   <property name="geometry">
+    <rect>
+     <x>1140</x>
+     <y>480</y>
+     <width>701</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_msg1">
+   <property name="geometry">
+    <rect>
+     <x>1140</x>
+     <y>330</y>
+     <width>701</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>27</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="ClickableLabel" name="label_msg3">
+   <property name="geometry">
+    <rect>
+     <x>1140</x>
+     <y>630</y>
+     <width>701</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+color:rgb(0, 102, 153);
+border-radius:15px; 
+
+background-color:#FFFFFF;
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnDeskTop">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>770</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>通信检测</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnAlarmProcess">
+   <property name="geometry">
+    <rect>
+     <x>510</x>
+     <y>770</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>报警处理</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnAlarmInfo">
+   <property name="geometry">
+    <rect>
+     <x>880</x>
+     <y>770</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>报警分析</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnVedio">
+   <property name="geometry">
+    <rect>
+     <x>1250</x>
+     <y>770</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>实时视频</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnUnLock">
+   <property name="geometry">
+    <rect>
+     <x>1250</x>
+     <y>900</y>
+     <width>241</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>黑体</family>
+     <pointsize>25</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+   </property>
+   <property name="text">
+    <string>停止播报</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>ClickableLabel</class>
+   <extends>QLabel</extends>
+   <header>clickablelabel.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

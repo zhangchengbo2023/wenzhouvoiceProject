@@ -1,0 +1,1014 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DetectDialog</class>
+ <widget class="QDialog" name="DetectDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>873</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout" stretch="1,6">
+     <item>
+      <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="10,1">
+       <item>
+        <spacer name="horizontalSpacer">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="pushButton">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>30</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>X</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="S0101_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0101_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLabel" name="S0101_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0101_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="S0102_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0102_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QLabel" name="S0102_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0102_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="4">
+        <widget class="QLabel" name="S0103_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0103_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="5">
+        <widget class="QLabel" name="S0103_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0103_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="S0104_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0104_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLabel" name="S0104_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0104_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="2">
+        <widget class="QLabel" name="S0105_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0105_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="3">
+        <widget class="QLabel" name="S0105_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0105_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="4">
+        <widget class="QLabel" name="S0106_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0106_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="5">
+        <widget class="QLabel" name="S0106_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0106_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="S0107_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0107_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLabel" name="S0107_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0107_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="2">
+        <widget class="QLabel" name="S0108_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0108_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="3">
+        <widget class="QLabel" name="S0108_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0108_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="4">
+        <widget class="QLabel" name="S0109_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0109_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="5">
+        <widget class="QLabel" name="S0109_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0109_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <widget class="QLabel" name="S0110_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0110_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QLabel" name="S0110_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0110_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="2">
+        <widget class="QLabel" name="S0111_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0111_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="3">
+        <widget class="QLabel" name="S0111_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0111_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="4">
+        <widget class="QLabel" name="S0112_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0112_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="5">
+        <widget class="QLabel" name="S0112_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0112_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <widget class="QLabel" name="S0113_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0113_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <widget class="QLabel" name="S0113_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0113_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <widget class="QLabel" name="S0114_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0114_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="3">
+        <widget class="QLabel" name="S0114_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0114_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="4">
+        <widget class="QLabel" name="S0115_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0115_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="5">
+        <widget class="QLabel" name="S0115_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0115_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <widget class="QLabel" name="S0116_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0116_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QLabel" name="S0116_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0116_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QLabel" name="S0117_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0117_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="3">
+        <widget class="QLabel" name="S0117_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0117_4</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="4">
+        <widget class="QLabel" name="S0118_1">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0118_1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="5">
+        <widget class="QLabel" name="S0118_4">
+         <property name="font">
+          <font>
+           <family>黑体</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+color:#F0F8FF;
+border-radius:5px; 
+background-color:transparent;
+background-color:rgba(0, 102, 153,170);
+
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>S0118_4</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
